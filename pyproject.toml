@@ -42,7 +42,7 @@ dev = ["pytest>=8"]
 # Heavy packages used only by the adapter tests; pinned to the versions probed on 2026-11-10.
 ml = [
     "torch==2.15.0",
-    "transformers==5.22.2",
+    "transformers==5.25.0",
     "tokenizers==0.23.3",
     "numpy==2.5.4; python_version >= '3.12'",
     "numpy>=1.26; python_version < '3.12'",
